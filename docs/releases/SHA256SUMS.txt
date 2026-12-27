@@ -1,4 +1,3 @@
 2f6a4161dfa606ee791f9d340706dbbdaaf180da6afb1233ccac460d44e5221f  Loom-Browser-Winter-Edition-2026-win64-setup.exe
 48bc6eaabc04d1db451fddb2c70380e63eeb9200dfbc4b31aa85a02093ae7a87  Loom-Browser-Winter-Edition-2026-win64-portable.zip
 9ad2dba6fcbb06636e021fb66f6fa62e15e2a47bc777f610101122d123c14acf  Loom-Browser-Winter-Edition-2026-linux-pack.tar.gz
-076c93294bb694ba67cee2dbb01865c11843b9995e5341ce86ffa6e6f489835c  Loom-Browser-Winter-Edition-2026-macos-pack.zip

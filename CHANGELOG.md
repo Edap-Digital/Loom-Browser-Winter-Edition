@@ -11,4 +11,4 @@
   - Katmanlı kar yağışı, arama kutusunda biriken kar, fareyle kar süpürme ve zeminde kardan adam yapma.
   - Kış geyikleri ve uçan kızak animasyonu.
 - **Bağımsız Kontroller:** Sol bar ve Yeni Sekme için ayrı `❄️` aç/kapa düğmeleri; normal web sekmelerinden tamamen izole.
-- **Platform Paketleri:** Windows 64-bit Kurulum (`.exe`), Windows Taşınabilir (`.zip`), Linux standalone kiti (`.tar.gz`) ve macOS derleme kiti (`.zip`).
+- **Platform Paketleri:** Yalnızca Windows 64-bit Kurulum (`.exe`), Windows Taşınabilir (`.zip`) ve Linux standalone kiti (`.tar.gz`).

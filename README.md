@@ -76,9 +76,8 @@ Resmi kurulum paketlerini ve SHA-256 doğrulama özetlerini **[GitHub Releases](
 | **Windows (64-bit) Kurulum** | `Loom-Browser-Winter-Edition-2026-win64-setup.exe` | Bağımsız Windows kurulum sihirbazı. SmartScreen uyarısı çıkarsa `SHA256SUMS.txt` ile doğrulayıp *Ek bilgi → Yine de çalıştır* adımıyla kurabilirsiniz. |
 | **Windows (64-bit) Taşınabilir** | `Loom-Browser-Winter-Edition-2026-win64-portable.zip` | Kurulumsuz, klasöre çıkarıp doğrudan çalıştırılabilen bağımsız paket. |
 | **Linux (x86_64)** | `Loom-Browser-Winter-Edition-2026-linux-pack.tar.gz` | Bağımsız `loom-winter` Linux kurulum ve paketleme kiti (`./linux/setup-linux.sh --artifact --package`). |
-| **macOS (Kit)** | `Loom-Browser-Winter-Edition-2026-macos-pack.zip` | Apple Silicon & Intel derleme kiti (`./macos/setup-macos.sh --artifact --package`). |
 
-> Güncel sürüm notları ve SHA-256 özetleri için: [docs/releases/RELEASE_NOTES.md](docs/releases/RELEASE_NOTES.md) · [docs/releases/SHA256SUMS.txt](docs/releases/SHA256SUMS.txt)
+> Resmi sürümler yalnızca **Windows (64-bit)** ve **Linux (x86_64)** için yayınlanmaktadır. Güncel sürüm notları ve SHA-256 özetleri için: [docs/releases/RELEASE_NOTES.md](docs/releases/RELEASE_NOTES.md) · [docs/releases/SHA256SUMS.txt](docs/releases/SHA256SUMS.txt)
 
 ---
 
@@ -88,11 +87,10 @@ Resmi kurulum paketlerini ve SHA-256 doğrulama özetlerini **[GitHub Releases](
 Loom-Browser-Winter-Edition/
 ├── overlay/                   # Ortak Winter Edition arayüz, Kış Stüdyosu, tema ve ikonlar
 ├── overlay-l10n/              # Türkçe (tr) yerelleştirme dosyaları
-├── patches/loom.patch         # Linux & macOS Gecko çekirdek yaması
+├── patches/loom.patch         # Linux Gecko çekirdek yaması
 ├── scripts/                   # omni.ja Winter yama aracı ve yardımcı betikler
 ├── windows/                   # Windows arayüz overlay, Inno Setup (.iss) ve yama
 ├── linux/                     # Linux .desktop, ikonlar, sıfırdan derleme & yama betikleri
-├── macos/                     # macOS .icns, mozconfig, GitHub Actions & derleme betikleri
 ├── docs/                      # Ekran görüntüleri, sürüm notları, Gizlilik ve Lisans belgeleri
 ├── gecko.env & mozconfig      # Sabitlenmiş Gecko sürümü ve derleme yapılandırması
 └── LICENSE                    # Çift katmanlı lisans metni
@@ -103,7 +101,7 @@ Loom-Browser-Winter-Edition/
 ## Kaynaktan Derleme
 
 <details>
-<summary><strong>Linux, Windows ve macOS için derleme adımları</strong></summary>
+<summary><strong>Windows ve Linux için derleme adımları</strong></summary>
 
 ### Linux
 - **Sıfırdan derleme ve paketleme:**
@@ -119,13 +117,6 @@ Loom-Browser-Winter-Edition/
 
 ### Windows (64-bit)
 - `windows/overlay/` ve `windows/patches/loom.patch` ile MozillaBuild üzerinden derlenir; kurulum paketi `windows/loom-winter-setup.iss` (Inno Setup) ile üretilir.
-
-### macOS (Apple Silicon & Intel)
-- **Sıfırdan `.app` / `.dmg` derlemesi:**
-  ```bash
-  chmod +x macos/setup-macos.sh
-  ./macos/setup-macos.sh --artifact --package
-  ```
 
 </details>
 
