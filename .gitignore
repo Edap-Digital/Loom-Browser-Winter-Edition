@@ -1,0 +1,36 @@
+# Local portable test builds, release binaries, and Gecko checkouts
+/app/
+/releases/
+firefox/
+firefox-linux/
+firefox-macos/
+obj-*/
+.l10n-upstream/
+dist/
+windows/firefox/
+windows/obj-*/
+windows/.l10n-upstream/
+windows/dist/
+node_modules/
+profiles/
+*.profile/
+
+# Release binaries and archives (upload these to GitHub Releases, not Git history)
+*.AppImage
+*.exe
+*.msi
+*.dmg
+*.deb
+*.rpm
+*.tar.xz
+*.tar.gz
+*.zip
+
+# OS / editor / Python artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.log
+__pycache__/
+*.pyc

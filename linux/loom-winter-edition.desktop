@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Name=Loom Browser Winter Edition
+GenericName=Web Browser
+Comment=Standalone Winter Edition of Loom Browser with snowfall, holiday ornaments, and winter themes
+Exec=@EXEC_PATH@ %u
+Icon=loom-winter-edition
+Terminal=false
+Type=Application
+Categories=Network;WebBrowser;
+MimeType=text/html;text/xml;application/xhtml+xml;x-scheme-handler/http;x-scheme-handler/https;
+StartupWMClass=loom-winter

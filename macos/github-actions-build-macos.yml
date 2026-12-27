@@ -1,0 +1,45 @@
+# Optional GitHub Actions Workflow: Build Standalone macOS (.dmg) & Linux (.tar.gz) Winter Edition
+# Copy this file to `.github/workflows/build-winter-edition.yml` to build native macOS Apple Silicon
+# & Intel .dmg installers directly on GitHub's cloud runners!
+name: Build Loom Winter Edition (macOS & Linux)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-macos:
+    strategy:
+      matrix:
+        include:
+          - os: macos-14
+            arch: arm64
+          - os: macos-13
+            arch: x86_64
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Loom Winter Edition macOS (.dmg)
+        run: |
+          chmod +x winter-edition/macos/setup-macos.sh
+          ./winter-edition/macos/setup-macos.sh --artifact --package
+      - name: Upload macOS DMG artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: loom-winter-macos-${{ matrix.arch }}
+          path: |
+            winter-edition/releases/Loom-Browser-Winter-Edition-2026-macos-*.dmg
+            winter-edition/releases/Loom-Browser-Winter-Edition-2026-macos-*.dmg.sha256
+
+  build-linux:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build Loom Winter Edition Linux
+        run: |
+          chmod +x winter-edition/linux/setup-linux.sh
+          ./winter-edition/linux/setup-linux.sh --artifact --package
+      - name: Upload Linux archive artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: loom-winter-linux-x86_64
+          path: winter-edition/obj-loom-winter-linux/dist/*.tar.*
