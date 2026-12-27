@@ -75,7 +75,7 @@ Resmi kurulum paketlerini ve SHA-256 doğrulama özetlerini **[GitHub Releases](
 | :--- | :--- | :--- |
 | **Windows (64-bit) Kurulum** | `Loom-Browser-Winter-Edition-2026-win64-setup.exe` | Bağımsız Windows kurulum sihirbazı. SmartScreen uyarısı çıkarsa `SHA256SUMS.txt` ile doğrulayıp *Ek bilgi → Yine de çalıştır* adımıyla kurabilirsiniz. |
 | **Windows (64-bit) Taşınabilir** | `Loom-Browser-Winter-Edition-2026-win64-portable.zip` | Kurulumsuz, klasöre çıkarıp doğrudan çalıştırılabilen bağımsız paket. |
-| **Linux (x86_64)** | `Loom-Browser-Winter-Edition-2026-linux-pack.tar.gz` | Bağımsız `loom-winter` Linux kurulum ve paketleme kiti (`./linux/setup-linux.sh --artifact --package`). |
+| **Linux (x86_64) Hazır Paket** | `Loom-Browser-Winter-Edition-2026-linux-x86_64.tar.xz` | Derlenmiş, Türkçe dil destekli hazır Linux paketi. Arşivi çıkarıp `./install.sh` ile kurabilir veya `./loom/loom` ile doğrudan çalıştırabilirsiniz. |
 
 > Resmi sürümler yalnızca **Windows (64-bit)** ve **Linux (x86_64)** için yayınlanmaktadır. Güncel sürüm notları ve SHA-256 özetleri için: [docs/releases/RELEASE_NOTES.md](docs/releases/RELEASE_NOTES.md) · [docs/releases/SHA256SUMS.txt](docs/releases/SHA256SUMS.txt)
 
